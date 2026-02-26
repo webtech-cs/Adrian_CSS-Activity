@@ -1,0 +1,29 @@
+*{
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 20px;
+    background-color: green;
+    color: white;
+}
+
+nav{
+    margin-top: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+a:hover {
+    background-color: rgba(0, 255, 136, 0.76);
+    color: white;
+}
